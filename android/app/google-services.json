@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1053557316001",
+    "project_id": "chatapp-db5db",
+    "storage_bucket": "chatapp-db5db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053557316001:android:a04e44e8cbd234878653e0",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrNCXRdX2zqi-84f3w-rNE1pcd5g84Ryw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
